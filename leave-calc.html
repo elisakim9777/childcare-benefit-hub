@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>2026 육아휴직 급여 계산기 | 6+6 부모함께육아휴직·사후지급금 폐지 반영</title>
+<meta name="description" content="2026년 기준 육아휴직 급여를 월별로 계산합니다. 통상임금 100%·월 상한 250만 원, 6+6 부모함께육아휴직제(최대 450만 원), 사후지급금 폐지를 반영해 부부 합산 금액을 보여 줍니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="육아혜택 계산소">
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="https://elisakim9777.github.io/childcare-benefit-hub/leave-calc.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="육아혜택 계산소">
+<meta property="og:title" content="2026 육아휴직 급여 계산기 (6+6 부모함께육아휴직 반영)">
+<meta property="og:description" content="본인·배우자 통상임금과 휴직 개월을 넣으면 월별 육아휴직 급여와 6+6 적용 시 차액을 계산합니다.">
+<meta property="og:url" content="https://elisakim9777.github.io/childcare-benefit-hub/leave-calc.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "2026 육아휴직 급여 계산기",
+      "url": "https://elisakim9777.github.io/childcare-benefit-hub/leave-calc.html",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "웹 브라우저",
+      "inLanguage": "ko-KR",
+      "description": "통상임금과 육아휴직 개월 수를 입력하면 2026년 월별 육아휴직 급여, 6+6 부모함께육아휴직제 적용 금액, 부부 합산액을 계산합니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://elisakim9777.github.io/childcare-benefit-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "육아휴직 급여 계산기", "item": "https://elisakim9777.github.io/childcare-benefit-hub/leave-calc.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "6+6 부모함께육아휴직제는 부모가 동시에 쉬어야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "동시에 쉬지 않아도 됩니다. 자녀 생후 18개월 이내에 부모가 각각 육아휴직을 시작하면 되고, 두 사람이 겹쳐서 사용한 기간만큼 첫 6개월 상한액(250만~450만 원)이 적용됩니다. 겹치는 기간이 3개월이면 1~3개월차 상한까지만 적용됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "사후지급금이 폐지되면 급여를 얼마나 받나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2025년부터 육아휴직 급여의 25%를 복직 후에 지급하던 사후지급금 제도가 폐지되었습니다. 휴직 기간 중 매월 상한액 범위의 급여를 전액 받고, 복직 후 추가로 청구할 금액은 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "육아휴직 급여에 세금과 건강보험료가 붙나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "육아휴직 급여는 소득세가 부과되지 않습니다. 다만 건강보험료는 휴직 전 보수월액을 기준으로 부과될 수 있고, 회사 규정에 따라 4대보험료 처리가 달라지므로 급여 담당자에게 확인하는 것이 좋습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">육</span>육아혜택 계산소 <span class="brand-sub">2026</span></a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav-links">☰</button>
+    <nav class="nav-links" id="site-nav-links" aria-label="주요 메뉴">
+      <a href="index.html">지원금 계산기</a>
+      <a href="leave-calc.html" aria-current="page">육아휴직</a>
+      <a href="tax-split.html">연말정산 몰아주기</a>
+      <a href="idolbom-calc.html">아이돌봄</a>
+      <a href="guides/index.html">가이드</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <nav class="breadcrumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="index.html">홈</a></li>
+      <li aria-current="page">육아휴직 급여 계산기</li>
+    </ol>
+  </nav>
+
+  <div class="page-head">
+    <h1>2026 육아휴직 급여 계산기</h1>
+    <p class="lead">부부의 통상임금과 휴직 개월 수를 넣으면 월별 급여와 6+6 부모함께육아휴직제 적용 금액을 함께 계산합니다. 2025년부터 사후지급금이 폐지되어, 계산된 금액을 복직 후에 떼어 두지 않아도 됩니다.</p>
+    <div class="meta-row">
+      <span class="accent">2026년 고용보험법 기준</span>
+      <span>사후지급금 폐지 반영</span>
+      <span>월 상한 250만~450만 원</span>
+    </div>
+  </div>
+
+  <div class="grid split">
+    <div class="col sticky-col">
+      <div class="card">
+        <div class="card-title"><span>내 조건 입력</span><span class="tag">만 원 단위</span></div>
+
+        <div class="field">
+          <div class="field-label">
+            <span>자녀 생후 개월 수</span>
+            <span class="field-val" id="childMonthVal">6개월</span>
+          </div>
+          <input type="range" id="childMonths" min="0" max="36" step="1" value="6" aria-label="자녀 생후 개월 수">
+          <p class="field-help" id="sixEligibility">생후 18개월 이내라 6+6 부모함께육아휴직제를 적용할 수 있습니다.</p>
+        </div>
+
+        <div class="field">
+          <div class="field-label">
+            <span>본인 월 통상임금 (세전)</span>
+            <span class="field-val" id="wage1Val">350만 원</span>
+          </div>
+          <input type="range" id="wage1" min="150" max="600" step="10" value="350" aria-label="본인 월 통상임금">
+        </div>
+
+        <div class="field">
+          <div class="field-label">
+            <span>본인 휴직 개월 수</span>
+            <span class="field-val" id="months1Val">6개월</span>
+          </div>
+          <input type="range" id="months1" min="1" max="18" step="1" value="6" aria-label="본인 휴직 개월 수">
+        </div>
+
+        <div class="field">
+          <div class="toggle-row" id="spouseToggle" role="button" tabindex="0" aria-pressed="false">
+            <div>
+              <div style="font-size:13px;font-weight:700;">배우자도 육아휴직 사용</div>
+              <div class="field-help" style="margin:0;">6+6 적용에는 부부 모두의 휴직이 필요합니다</div>
+            </div>
+            <div class="switch" id="spouseSwitch" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div id="spouseInputs" class="hidden" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);">
+          <div class="field">
+            <div class="field-label">
+              <span>배우자 월 통상임금</span>
+              <span class="field-val" id="wage2Val">320만 원</span>
+            </div>
+            <input type="range" id="wage2" min="150" max="600" step="10" value="320" aria-label="배우자 월 통상임금">
+          </div>
+          <div class="field">
+            <div class="field-label">
+              <span>배우자 휴직 개월 수</span>
+              <span class="field-val" id="months2Val">6개월</span>
+            </div>
+            <input type="range" id="months2" min="1" max="18" step="1" value="6" aria-label="배우자 휴직 개월 수">
+          </div>
+          <div class="toggle-row" id="sixToggle" role="button" tabindex="0" aria-pressed="false">
+            <div>
+              <div style="font-size:13px;font-weight:700;">6+6 부모함께육아휴직제</div>
+              <div class="field-help" style="margin:0;">생후 18개월 이내 자녀에만 적용</div>
+            </div>
+            <div class="switch" id="sixSwitch" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>2026년 월별 상한액</span><span class="tag">통상임금 100% 기준</span></div>
+        <div class="table-wrap">
+          <table class="kv-table">
+            <thead><tr><th>구간</th><th class="num">일반 육아휴직</th><th class="num">6+6 적용</th></tr></thead>
+            <tbody>
+              <tr><td>1개월</td><td class="num">250만</td><td class="num">250만</td></tr>
+              <tr><td>2개월</td><td class="num">250만</td><td class="num">250만</td></tr>
+              <tr><td>3개월</td><td class="num">250만</td><td class="num">300만</td></tr>
+              <tr><td>4개월</td><td class="num">200만</td><td class="num">350만</td></tr>
+              <tr><td>5개월</td><td class="num">200만</td><td class="num">400만</td></tr>
+              <tr><td>6개월</td><td class="num">200만</td><td class="num">450만</td></tr>
+              <tr><td>7~12개월</td><td class="num">통상임금 80%·160만</td><td class="num">일반 구간 적용</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="footnote">상한액은 월 단위이며, 휴직을 월 중간에 시작하면 일할 계산합니다. 하한액은 월 70만 원입니다.</p>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card hero">
+        <div class="hero-label">부부 합산 육아휴직 급여</div>
+        <div class="hero-total" id="totalPay">0원</div>
+        <div class="hero-monthly" id="totalMonthly">본인 0원 + 배우자 0원</div>
+        <div class="split-legend">
+          <span>본인 <strong id="ownPay">0원</strong></span>
+          <span>배우자 <strong id="spousePay">0원</strong></span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span id="breakdownTitle">본인 월별 급여</span><span class="tag" id="breakdownTag">일반 기준</span></div>
+        <div class="table-wrap">
+          <table class="kv-table" id="monthTable">
+            <thead><tr><th>월차</th><th class="num">급여</th><th>적용 기준</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div id="spouseTableWrap" class="hidden" style="margin-top:14px;">
+          <div style="font-size:13px;font-weight:700;margin-bottom:6px;">배우자 월별 급여</div>
+          <div class="table-wrap">
+            <table class="kv-table" id="spouseTable">
+              <thead><tr><th>월차</th><th class="num">급여</th><th>적용 기준</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" id="compareCard">
+        <div class="card-title"><span>6+6 적용하면 얼마나 더 받나요?</span><span class="tag">비교</span></div>
+        <div id="compareBody"></div>
+      </div>
+
+      <div class="card">
+        <div class="actions">
+          <button class="btn-primary" type="button" id="copyBtn">계산 결과 복사</button>
+          <a class="btn-ghost" href="index.html">지원금 종합 계산</a>
+        </div>
+        <pre id="summaryBox" class="summary-pre hidden" aria-live="polite"></pre>
+        <p class="footnote">※ 고용보험 가입 근로자(피보험 단위기간 180일 이상, 휴직 30일 이상) 기준입니다. 공무원·교원은 별도 규정이 적용됩니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 본문 ================= -->
+  <article class="prose" style="margin-top:36px;">
+    <h2>2026년 육아휴직 급여, 무엇이 달라졌나</h2>
+    <p>육아휴직 급여는 2025년 제도 개편 이후 <strong>사후지급금 없이 매월 전액 지급</strong>되는 구조로 바뀌었습니다. 예전에는 급여의 25%를 회사에 복직한 뒤에 받는 적립금 형태로 남겨 두었는데, 이 제도가 폐지되면서 휴직 중 현금 흐름이 넉넉해졌습니다. 2026년에는 여기에 더해 부모가 모두 3개월 이상 육아휴직을 사용하면 <strong>휴직 기간이 각각 1년에서 1년 6개월로 늘어나는 제도</strong>가 함께 운영됩니다.</p>
+    <p>급여 구조는 통상임금을 기준으로 세 구간으로 나뉩니다. 첫 3개월은 통상임금의 100%(월 최대 250만 원), 4~6개월은 100%(월 최대 200만 원), 7개월 이후는 통상임금의 80%(월 최대 160만 원)입니다. 어느 구간이든 하한은 월 70만 원이라, 통상임금이 낮은 근로자도 최소 금액은 보장됩니다.</p>
+
+    <h2>6+6 부모함께육아휴직제, 조건이 핵심입니다</h2>
+    <p>이름은 6+6이지만 실제로는 <strong>부모가 공통으로 사용한 기간</strong>만큼만 상한이 올라갑니다. 자녀가 생후 18개월 이내일 때 부모가 각각 육아휴직을 시작하면, 첫 6개월 급여 상한이 1개월 250만 원에서 매달 50만 원씩 올라 6개월째 450만 원까지 적용됩니다. 두 사람이 동시에 쉬지 않아도 되고, 순차적으로 사용해도 됩니다. 다만 두 번째 사람이 휴직을 시작할 때 자녀가 생후 18개월을 넘지 않아야 하고, 한 사람이 분할 사용하는 경우에는 분할한 휴직의 재개시일도 18개월 이내여야 합니다.</p>
+    <table>
+      <caption>부모가 공통으로 3개월을 사용한 경우의 상한 적용 예</caption>
+      <thead><tr><th>월차</th><th class="num">적용 상한</th><th>설명</th></tr></thead>
+      <tbody>
+        <tr><td>1개월</td><td class="num">250만 원</td><td>6+6 공통 구간</td></tr>
+        <tr><td>2개월</td><td class="num">250만 원</td><td>6+6 공통 구간</td></tr>
+        <tr><td>3개월</td><td class="num">300만 원</td><td>6+6 공통 구간의 마지막 달</td></tr>
+        <tr><td>4개월</td><td class="num">200만 원</td><td>공통 구간 종료 → 일반 4~6개월 상한</td></tr>
+        <tr><td>7개월 이후</td><td class="num">160만 원</td><td>통상임금 80% 구간</td></tr>
+      </tbody>
+    </table>
+    <p>흔히 하는 오해가 "6+6을 쓰면 12개월 내내 450만 원을 받는다"는 것입니다. 실제로는 6개월차에만 450만 원이 적용되고, 7개월차부터는 다시 일반 구간(80%·160만 원 상한)으로 내려갑니다. 이 계산기의 월별 표가 그 구조를 그대로 보여 줍니다.</p>
+
+    <h2>신청 절차와 놓치기 쉬운 조건</h2>
+    <ul>
+      <li><strong>휴직 시작 30일 전 신청</strong>: 회사에 육아휴직을 신청할 때는 개시일 30일 전까지 서면으로 알려야 합니다. 급여 신청은 휴직 시작 후 1개월이 지난 날부터 휴직 종료 후 12개월 이내에 고용24에서 할 수 있습니다.</li>
+      <li><strong>피보험 단위기간 180일</strong>: 급여를 받으려면 신청일 기준 고용보험 피보험 단위기간이 통산 180일 이상이어야 합니다. 이전 직장 기간도 합산됩니다.</li>
+      <li><strong>휴직 중 취업·자영업 금지</strong>: 휴직 기간에 다른 사업장에 취업하거나 사업자등록을 내면 해당 기간 급여는 지급되지 않습니다.</li>
+      <li><strong>배우자 출산휴가와 구분</strong>: 배우자 출산휴가(10일)는 육아휴직과 별개입니다. 6+6의 공통 사용 기간에는 포함되지 않습니다.</li>
+    </ul>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq-list">
+      <details class="faq">
+        <summary>6+6은 부모가 꼭 동시에 쉬어야 하나요?</summary>
+        <div class="faq-body">
+          <p>아닙니다. 순차 사용도 인정됩니다. 다만 두 사람의 휴직 기간이 겹치는 만큼만 상한이 올라가므로, 아빠가 3개월, 엄마가 6개월을 쓴다면 공통 구간은 3개월입니다. 이때 4개월차부터는 일반 상한이 적용됩니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>급여가 통상임금보다 많을 수 있나요?</summary>
+        <div class="faq-body">
+          <p>없습니다. 상한액이 통상임금보다 높더라도 지급액은 통상임금을 넘지 않습니다(예: 통상임금 300만 원이면 6개월차에도 300만 원). 상한액은 '최대 얼마까지'를 정한 숫자일 뿐입니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>육아휴직 급여에 세금과 건강보험료가 붙나요?</summary>
+        <div class="faq-body">
+          <p>소득세는 부과되지 않습니다. 건강보험료는 휴직 전 보수월액을 기준으로 부과되는 경우가 많아, 실수령액이 계산값보다 조금 적을 수 있습니다. 회사 급여 담당자에게 휴직 중 4대보험 처리 방식을 확인해 두세요.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>휴직을 중간에 나눠 쓸 수 있나요?</summary>
+        <div class="faq-body">
+          <p>가능합니다. 육아휴직은 분할 사용이 허용되며, 분할한 휴직도 6+6 적용 대상이 될 수 있습니다. 다만 분할 후 재개시일이 자녀 생후 18개월 이내여야 하고, 급여는 사용한 개월 수를 기준으로 다시 1개월차부터 계산되므로 미리 계획하는 것이 좋습니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>회사가 휴직을 거부하면 어떻게 하나요?</summary>
+        <div class="faq-body">
+          <p>육아휴직은 법정 권리입니다. 사업주는 근로자의 육아휴직 신청을 거부할 수 없고, 이를 이유로 해고나 불리한 처우를 하면 부당해고·차별 대우로 다툴 수 있습니다. 거부 사실을 서면·메시지로 남기고 고용노동부 1350에 상담하세요.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2>참고한 자료</h2>
+    <div class="sources">
+      <ol>
+        <li>고용보험법 제70조 및 같은 법 시행령 제95조의3(부모함께육아휴직제) — 2026년 기준 상한액 250·250·300·350·400·450만 원</li>
+        <li>고용노동부 고용24 육아휴직급여 안내, 1350 상담 사례(2026.1·2026.8)</li>
+        <li>연합뉴스 팩트체크 「1년반으로 늘어난 육아휴직, 누구나 다 쓸 수 있을까」(2026.5.6) — 공통 사용 기간 산정 사례</li>
+        <li>고용노동부 빠른인터넷상담 — 2025년 이후 사후지급금 폐지 및 구간별 상한</li>
+      </ol>
+      <p style="margin-top:10px;">계산 기준일 2026년 12월 15일. 이 계산기는 참고용 추정치이며, 최종 지급액은 고용센터의 결정을 따릅니다.</p>
+    </div>
+  </article>
+
+  <section class="block">
+    <h2>함께 보면 좋은 계산기</h2>
+    <div class="link-cards cols-3">
+      <a class="link-card" href="index.html">
+        <div class="lc-kicker">계산기</div>
+        <div class="lc-title">육아·교육비 지원금 종합</div>
+        <p class="lc-desc">아동수당·부모급여·방과후 이용권·연말정산 절세를 한 번에.</p>
+      </a>
+      <a class="link-card" href="tax-split.html">
+        <div class="lc-kicker">계산기</div>
+        <div class="lc-title">연말정산 몰아주기</div>
+        <p class="lc-desc">부부 중 누구에게 자녀 공제를 몰아줄지 비교합니다.</p>
+      </a>
+      <a class="link-card" href="idolbom-calc.html">
+        <div class="lc-kicker">계산기</div>
+        <div class="lc-title">아이돌봄 지원 판정</div>
+        <p class="lc-desc">휴직 후 복직 전 돌봄 공백에 쓸 수 있는 지원금.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">육</span>육아혜택 계산소</a>
+        <p>2026년 기준 육아·교육비 지원금을 누구나 무료로 계산해 보는 도구 모음입니다. 회원가입도, 입력값 저장도 없습니다.</p>
+      </div>
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <div class="footer-col">
+          <h4>계산기</h4>
+          <ul>
+            <li><a href="index.html">지원금 종합 계산</a></li>
+            <li><a href="leave-calc.html">육아휴직 급여</a></li>
+            <li><a href="tax-split.html">연말정산 몰아주기</a></li>
+            <li><a href="idolbom-calc.html">아이돌봄 판정</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>가이드</h4>
+          <ul>
+            <li><a href="guides/child-allowance-2026.html">아동수당 2026</a></li>
+            <li><a href="guides/arts-tax-credit-2026.html">예체능 학원비 공제</a></li>
+            <li><a href="guides/sido-birth-support-2026.html">시·도 출산지원금</a></li>
+            <li><a href="guides/grade3-voucher-2026.html">초3 방과후 이용권</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>사이트</h4>
+          <ul>
+            <li><a href="about.html">소개·계산 기준</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="contact.html">문의하기</a></li>
+            <li><a href="guides/index.html">가이드 전체</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-current-year>2026</span> 육아혜택 계산소. 계산 결과는 참고용 추정치이며 법적·재무적 판단의 근거가 될 수 없습니다.</p>
+      <p>이 사이트는 Google AdSense 등 제3자 광고를 게재할 수 있습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 확인해 주세요.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">복사했어요.</div>
+<script src="assets/common.js"></script>
+<script src="assets/leave-calc.js"></script>
+</body>
+</html>

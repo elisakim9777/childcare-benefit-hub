@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>2026 아이돌봄서비스 지원금 계산기 | 중위소득 250%·맞벌이 25% 경감 판정</title>
+<meta name="description" content="2026년 아이돌봄서비스 정부지원 대상을 판정합니다. 맞벌이 부부 합산소득 25% 경감, 중위소득 250% 이하 가~마형 구간, 시간제 기본형·종합형·영아종일제 단가로 월 본인부담금을 계산합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="육아혜택 계산소">
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="https://elisakim9777.github.io/childcare-benefit-hub/idolbom-calc.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="육아혜택 계산소">
+<meta property="og:title" content="2026 아이돌봄서비스 지원금 계산기">
+<meta property="og:description" content="가구원 수와 소득, 서비스 유형을 넣으면 정부지원 등급과 월 본인부담금을 계산합니다.">
+<meta property="og:url" content="https://elisakim9777.github.io/childcare-benefit-hub/idolbom-calc.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "2026 아이돌봄서비스 지원금 계산기",
+      "url": "https://elisakim9777.github.io/childcare-benefit-hub/idolbom-calc.html",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "웹 브라우저",
+      "inLanguage": "ko-KR",
+      "description": "가구원 수, 부부 합산소득, 맞벌이 여부, 서비스 유형과 이용시간을 입력하면 아이돌봄서비스 정부지원 등급(가~마형)과 월 지원금·본인부담금을 계산합니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://elisakim9777.github.io/childcare-benefit-hub/" },
+        { "@type": "ListItem", "position": 2, "name": "아이돌봄 지원금 계산기", "item": "https://elisakim9777.github.io/childcare-benefit-hub/idolbom-calc.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "맞벌이 25% 소득 경감은 어떻게 적용되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "부부 합산소득의 25%를 차감한 금액으로 소득 등급을 판정합니다. 예를 들어 합산 월 소득이 800만 원이면 600만 원으로 판정합니다. 다만 경감된 소득이 부부 중 낮은 소득보다 높으면 낮은 소득만큼만 경감합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "육아휴직 중이면 맞벌이로 인정되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "육아휴직이나 질병휴직 중인 사람은 휴직 기간과 관계없이 미취업자로 분류됩니다. 따라서 부부 중 한 사람이 휴직 중이면 맞벌이 소득 경감을 받을 수 없고, 소득도 합산하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "아이돌봄서비스와 어린이집 보육료를 함께 받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "영아종일제는 보육료·유아학비·부모급여·양육수당과 중복 지원이 되지 않습니다. 시간제 서비스는 보육료를 받는 아동이라도 어린이집·유치원 이용 시간 외에는 지원받을 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true">육</span>육아혜택 계산소 <span class="brand-sub">2026</span></a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav-links">☰</button>
+    <nav class="nav-links" id="site-nav-links" aria-label="주요 메뉴">
+      <a href="index.html">지원금 계산기</a>
+      <a href="leave-calc.html">육아휴직</a>
+      <a href="tax-split.html">연말정산 몰아주기</a>
+      <a href="idolbom-calc.html" aria-current="page">아이돌봄</a>
+      <a href="guides/index.html">가이드</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <nav class="breadcrumbs" aria-label="현재 위치">
+    <ol>
+      <li><a href="index.html">홈</a></li>
+      <li aria-current="page">아이돌봄 지원금 계산기</li>
+    </ol>
+  </nav>
+
+  <div class="page-head">
+    <h1>2026 아이돌봄서비스 지원금 계산기</h1>
+    <p class="lead">맞벌이 부부의 소득 경감과 기준중위소득 250% 상한을 반영해 정부지원 등급(가~마형)과 월 본인부담금을 계산합니다. 등원·학원 시간이 맞지 않는 오후 4시부터 7시 사이의 돌봄 공백을 메우는 데 실제로 얼마가 드는지 확인해 보세요.</p>
+    <div class="meta-row">
+      <span class="accent">2026년 아이돌봄 지원사업 안내 기준</span>
+      <span>맞벌이 25% 경감</span>
+      <span>중위소득 250% 이하</span>
+    </div>
+  </div>
+
+  <div class="grid split">
+    <div class="col sticky-col">
+      <div class="card">
+        <div class="card-title"><span>가구 조건</span><span class="tag">2026 기준</span></div>
+
+        <div class="field">
+          <div class="field-label"><span>가구원 수 (주민등록 기준)</span></div>
+          <select id="houseSize" aria-label="가구원 수">
+            <option value="3">3인 가구</option>
+            <option value="4" selected>4인 가구</option>
+            <option value="5">5인 가구</option>
+            <option value="6">6인 가구</option>
+            <option value="7">7인 가구</option>
+            <option value="8">8인 가구</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <div class="field-label">
+            <span>부부 합산 월 소득</span>
+            <span class="field-val" id="incomeVal">600만 원</span>
+          </div>
+          <input type="range" id="income" min="200" max="2500" step="10" value="600" aria-label="부부 합산 월 소득">
+          <p class="field-help">판정은 건강보험료 본인부담금으로 하는 것이 원칙이며, 이 계산기는 소득으로 근사합니다.</p>
+        </div>
+
+        <div class="field">
+          <div class="toggle-row" id="dualToggle" role="button" tabindex="0" aria-pressed="true">
+            <div>
+              <div style="font-size:13px;font-weight:700;">맞벌이 가구 (부부 모두 취업)</div>
+              <div class="field-help" style="margin:0;">부부 합산소득의 25% 경감</div>
+            </div>
+            <div class="switch on" id="dualSwitch" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label"><span>아이 나이</span></div>
+          <div class="seg" id="ageSeg">
+            <button type="button" data-val="pre" class="active">취학 전 (0~6세)</button>
+            <button type="button" data-val="post">취학 후 (7~12세)</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label"><span>서비스 유형</span></div>
+          <div class="seg cols-3" id="typeSeg">
+            <button type="button" data-val="basic" class="active">시간제 기본형</button>
+            <button type="button" data-val="full" style="grid-column:span 1;">시간제 종합형</button>
+            <button type="button" data-val="infant">영아종일제</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">
+            <span>월 이용시간</span>
+            <span class="field-val" id="hoursVal">80시간</span>
+          </div>
+          <input type="range" id="hours" min="10" max="220" step="5" value="80" aria-label="월 이용시간">
+          <p class="field-help">시간제는 연 960시간(월 평균 80시간)이 지원 한도입니다. 영아종일제는 월 80~200시간입니다.</p>
+        </div>
+
+        <div class="field">
+          <div class="toggle-row" id="multiToggle" role="button" tabindex="0" aria-pressed="false">
+            <div>
+              <div style="font-size:13px;font-weight:700;">다자녀 가구 (12세 이하 2명 이상)</div>
+              <div class="field-help" style="margin:0;">본인부담금 10% 추가 지원</div>
+            </div>
+            <div class="switch" id="multiSwitch" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="toggle-row" id="depopToggle" role="button" tabindex="0" aria-pressed="false">
+            <div>
+              <div style="font-size:13px;font-weight:700;">인구감소지역 거주</div>
+              <div class="field-help" style="margin:0;">본인부담금 5% 추가 지원</div>
+            </div>
+            <div class="switch" id="depopSwitch" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card hero">
+        <div class="hero-label">정부지원 판정 결과</div>
+        <div class="hero-total" id="gradeName">가형</div>
+        <div class="hero-monthly" id="gradeDesc">소득 기준을 입력해 주세요.</div>
+        <div class="split-legend">
+          <span>월 정부지원 <strong id="supportMonth">0원</strong></span>
+          <span>월 본인부담 <strong id="payMonth">0원</strong></span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>월 이용요금 구조</span><span class="tag" id="unitTag">시간당 12,790원</span></div>
+        <div class="table-wrap">
+          <table class="kv-table" id="feeTable">
+            <thead><tr><th>구분</th><th class="num">시간당</th><th class="num">월 합계</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div id="limitNote" style="margin-top:10px;"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>이 가구의 등급별 기준</span><span class="tag" id="sizeTag">4인 가구</span></div>
+        <div class="table-wrap">
+          <table class="kv-table" id="gradeTable">
+            <thead><tr><th>유형</th><th class="num">월 소득 기준</th><th class="num">지원율</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="footnote">지원율은 선택한 아동 연령·서비스 유형 기준입니다. 등급은 건강보험료로 정해지며, 이 표는 소득 기준 금액입니다.</p>
+      </div>
+
+      <div class="card">
+        <div class="actions">
+          <button class="btn-primary" type="button" id="copyBtn">계산 결과 복사</button>
+          <a class="btn-ghost" href="index.html">지원금 종합 계산</a>
+        </div>
+        <pre id="summaryBox" class="summary-pre hidden" aria-live="polite"></pre>
+        <p class="footnote">※ 실제 이용요금과 지원금은 지역 서비스제공기관의 시간당 요금, 심야·휴일 가산, 실제 이용시간에 따라 달라집니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 본문 ================= -->
+  <article class="prose" style="margin-top:36px;">
+    <h2>아이돌봄서비스는 '소득 등급'과 '지원율' 두 단계로 결정됩니다</h2>
+    <p>아이돌봄서비스는 12세 이하 아동을 둔 가정에 아이돌보미가 집으로 찾아와 돌봄을 제공하는 제도입니다. 정부지원을 받으려면 세 가지를 먼저 통과해야 합니다. 첫째 대한민국 국적과 주민등록번호가 있는 아동이어야 하고, 둘째 맞벌이·한부모·장애부모·다자녀·다문화·아동학대 피해위기 가정처럼 <strong>양육공백</strong>이 확인되어야 하며, 셋째 보육료·부모급여 등 다른 돌봄 지원과 중복되지 않아야 합니다. 이 세 가지를 통과한 가정을 대상으로 소득 등급과 지원율을 적용합니다.</p>
+    <p>2026년 기준 소득 등급은 기준중위소득을 기준으로 다섯 단계로 나뉩니다. 가형은 중위소득 75% 이하, 나형은 120% 이하, 다형은 150% 이하, 라형은 250% 이하이며, 250%를 넘으면 마형으로 정부지원이 없습니다. 4인 가구 기준으로 가형 487만 2천 원, 나형 779만 4천 원, 다형 974만 2천 원, 라형 1,623만 7천 원이 경계선입니다. 3인 가구는 402만·643만·804만·1,339만 8천 원으로 더 낮습니다.</p>
+
+    <h2>맞벌이 25% 경감, 계산 순서를 정확히</h2>
+    <p>맞벌이 가구는 부부 합산소득의 25%를 차감한 금액으로 등급을 판정합니다. 합산 월 소득이 800만 원이면 600만 원으로 판정되어 4인 가구 기준 나형(779만 4천 원 이하)에 들어갑니다. 여기서 놓치기 쉬운 규칙이 두 가지 있습니다. 첫째, <strong>경감된 소득이 부부 중 낮은 소득보다 높으면 낮은 소득만큼만 경감</strong>합니다. 둘째, <strong>육아휴직·질병휴직 중인 사람은 미취업자로 분류</strong>되어 맞벌이로 보지 않습니다. 부부가 함께 육아휴직을 쓰는 기간에는 25% 경감이 사라지고 소득 합산도 달라질 수 있으니, 복직 시점을 기준으로 다시 판정받는 것이 좋습니다.</p>
+
+    <h2>시간당 요금과 지원율</h2>
+    <p>2026년 시간제 기본형과 영아종일제의 시간당 이용요금은 12,790원, 시간제 종합형은 16,620원입니다. 정부지원은 등급과 아동의 취학 여부에 따라 비율이 달라집니다. 취학 전 아동은 가형 85%, 나형 60%, 다형 30%, 라형 15%이고, 취학 후 아동은 가형 80%, 나형 50%, 다형 25%, 라형 10%입니다. 종합형은 같은 등급에서 지원율이 더 낮습니다(취학 전 65·46·23·12%, 취학 후 62·38·19·8%).</p>
+    <div class="table-wrap">
+      <table>
+        <caption>2026년 아이돌봄서비스 유형별 시간당 요금</caption>
+        <thead><tr><th>서비스</th><th class="num">시간당 이용요금</th><th class="num">가형 지원금(취학 전)</th><th class="num">가형 본인부담</th></tr></thead>
+        <tbody>
+          <tr><td>시간제 기본형</td><td class="num">12,790원</td><td class="num">10,872원(85%)</td><td class="num">1,918원</td></tr>
+          <tr><td>시간제 종합형</td><td class="num">16,620원</td><td class="num">10,872원(65%)</td><td class="num">5,748원</td></tr>
+          <tr><td>영아종일제</td><td class="num">12,790원</td><td class="num">10,872원(85%)</td><td class="num">1,918원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>여기에 다자녀 가구(12세 이하 2명 이상)는 본인부담금의 10%, 인구감소지역은 5%를 추가로 지원받습니다. 본인부담이 1,918원인 가형 가정이 다자녀 추가 지원을 받으면 약 1,726원으로 내려갑니다. 금액은 작아 보이지만 월 80시간이면 1만 5천 원, 1년이면 18만 원 차이입니다.</p>
+
+    <h2>지원 시간 한도와 신청 방법</h2>
+    <ul>
+      <li><strong>시간제 연 960시간</strong>: 월 평균 80시간입니다. 한부모·장애부모·장애아동·청소년부모·조손 가정은 연 1,080시간까지 늘어납니다.</li>
+      <li><strong>영아종일제 월 80~200시간</strong>: 생후 3개월~36개월 아동이 대상입니다.</li>
+      <li><strong>신청</strong>: 읍·면·동 주민센터 방문 또는 복지로 온라인 신청. 맞벌이(직장건강보험 가입)와 한부모 가구는 공동인증서로 복지로 신청이 가능합니다.</li>
+      <li><strong>서비스 연계</strong>: 소득 등급이 결정되면 아이돌봄 홈페이지에서 지역 서비스제공기관을 지정하고 아이돌보미를 매칭합니다.</li>
+    </ul>
+    <div class="callout warn">
+      <strong>중복지원 주의:</strong> 영아종일제를 신청해 지원이 결정되면 부모급여나 양육수당은 자동으로 종료됩니다. 어린이집 보육료를 받는 아동도 시간제 서비스는 이용 시간 외에는 지원받을 수 있으므로, 둘 중 무엇이 유리한지 금액으로 비교해 보세요.
+    </div>
+
+    <h2>자주 묻는 질문</h2>
+    <div class="faq-list">
+      <details class="faq">
+        <summary>소득이 기준을 살짝 넘으면 지원이 아예 안 되나요?</summary>
+        <div class="faq-body">
+          <p>마형(중위소득 250% 초과)이 되면 정부지원은 없지만 서비스 자체는 전액 본인부담으로 이용할 수 있습니다. 경계선에 걸린 경우 건강보험료 본인부담금 산정 방식에 따라 등급이 달라질 수 있으므로 주민센터에서 모의계산을 요청해 보세요.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>부모 중 한 명이 육아휴직이면 어떻게 되나요?</summary>
+        <div class="faq-body">
+          <p>휴직자는 미취업자로 분류되어 맞벌이 25% 경감을 받을 수 없고, 부부 소득을 합산하지 않습니다. 휴직 중에는 직접 돌봄이 가능한 가정으로 보기 때문입니다. 복직 후에는 소득·양육공백 변동을 신고해 다시 판정받아야 합니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>시간제와 종합형은 무엇이 다른가요?</summary>
+        <div class="faq-body">
+          <p>기본형은 놀이·식사·등하원 같은 일반 돌봄이고, 종합형은 여기에 학습 지도나 숙제 관리 등이 더해지는 서비스입니다. 시간당 요금이 16,620원으로 높고 정부지원율은 낮아, 같은 시간을 이용해도 본인부담이 커집니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>야간이나 주말에도 이용할 수 있나요?</summary>
+        <div class="faq-body">
+          <p>가능하지만 심야(22시 이후)와 휴일에는 가산 요금이 붙습니다. 계산기의 금액은 기본 시간당 요금 기준이므로, 실제 이용 시간대에 따라 달라질 수 있습니다. 지역 기관에 가산 요율을 확인하세요.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>신청은 언제 해야 하나요?</summary>
+        <div class="faq-body">
+          <p>소득·양육공백 판정에 시간이 걸리므로 이용을 원하는 달의 전월 초에 신청하는 것이 안전합니다. 정부지원은 신청일이 속한 달부터 적용되고, 소급 지원은 되지 않습니다.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2>참고한 자료</h2>
+    <div class="sources">
+      <ol>
+        <li>성평등가족부 「2026년도 아이돌봄서비스 비용 및 지원가구 소득기준」(고시 제2025-12호, 2026.1.1 시행)</li>
+        <li>성평등가족부 아이돌봄지원사업 안내 — 가구원수별 소득기준, 맞벌이 25% 경감, 서비스별 지원율</li>
+        <li>찾기쉬운 생활법령정보 「아이돌봄 서비스」 — 양육공백 인정 기준, 중복지원 제한</li>
+        <li>아이돌봄 홈페이지(idolbom.go.kr) 정부지원 신청안내</li>
+      </ol>
+      <p style="margin-top:10px;">계산 기준일 2026년 12월 15일. 이 계산기는 참고용 추정치이며, 최종 판정은 주민센터·서비스제공기관의 결정을 따릅니다.</p>
+    </div>
+  </article>
+
+  <section class="block">
+    <h2>함께 보면 좋은 계산기</h2>
+    <div class="link-cards cols-3">
+      <a class="link-card" href="index.html">
+        <div class="lc-kicker">계산기</div>
+        <div class="lc-title">육아·교육비 지원금 종합</div>
+        <p class="lc-desc">아동수당·부모급여·방과후 이용권·절세 효과 합산.</p>
+      </a>
+      <a class="link-card" href="leave-calc.html">
+        <div class="lc-kicker">계산기</div>
+        <div class="lc-title">육아휴직 급여</div>
+        <p class="lc-desc">휴직 중에는 돌봄 지원 판정이 달라집니다.</p>
+      </a>
+      <a class="link-card" href="tax-split.html">
+        <div class="lc-kicker">계산기</div>
+        <div class="lc-title">연말정산 몰아주기</div>
+        <p class="lc-desc">돌봄비도 연말정산에서 일부 돌려받을 수 있습니다.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">육</span>육아혜택 계산소</a>
+        <p>2026년 기준 육아·교육비 지원금을 누구나 무료로 계산해 보는 도구 모음입니다. 회원가입도, 입력값 저장도 없습니다.</p>
+      </div>
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <div class="footer-col">
+          <h4>계산기</h4>
+          <ul>
+            <li><a href="index.html">지원금 종합 계산</a></li>
+            <li><a href="leave-calc.html">육아휴직 급여</a></li>
+            <li><a href="tax-split.html">연말정산 몰아주기</a></li>
+            <li><a href="idolbom-calc.html">아이돌봄 판정</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>가이드</h4>
+          <ul>
+            <li><a href="guides/child-allowance-2026.html">아동수당 2026</a></li>
+            <li><a href="guides/arts-tax-credit-2026.html">예체능 학원비 공제</a></li>
+            <li><a href="guides/sido-birth-support-2026.html">시·도 출산지원금</a></li>
+            <li><a href="guides/grade3-voucher-2026.html">초3 방과후 이용권</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>사이트</h4>
+          <ul>
+            <li><a href="about.html">소개·계산 기준</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="contact.html">문의하기</a></li>
+            <li><a href="guides/index.html">가이드 전체</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-current-year>2026</span> 육아혜택 계산소. 계산 결과는 참고용 추정치이며 법적·재무적 판단의 근거가 될 수 없습니다.</p>
+      <p>이 사이트는 Google AdSense 등 제3자 광고를 게재할 수 있습니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 확인해 주세요.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">복사했어요.</div>
+<script src="assets/common.js"></script>
+<script src="assets/idolbom-calc.js"></script>
+</body>
+</html>

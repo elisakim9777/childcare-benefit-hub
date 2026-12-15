@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# 사이트맵 위치 (도메인을 옮기면 이 줄도 함께 바꾸세요)
+Sitemap: https://elisakim9777.github.io/childcare-benefit-hub/sitemap.xml

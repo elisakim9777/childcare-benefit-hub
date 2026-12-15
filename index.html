@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>2026 육아·교육비 지원금 계산기 | 아동수당·부모급여·육아휴직 한 번에</title>
+<meta name="description" content="2026년 기준 아동수당(만 9세 미만), 부모급여, 초3 방과후 이용권, 자녀세액공제·교육비 공제, 육아휴직 급여, 시·도 출산지원금을 한 화면에서 계산합니다. 입력값은 브라우저에서만 처리되며 회원가입이 필요 없습니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="육아혜택 계산소">
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="https://elisakim9777.github.io/childcare-benefit-hub/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="육아혜택 계산소">
+<meta property="og:title" content="2026 육아·교육비 지원금 계산기">
+<meta property="og:description" content="아동수당·부모급여·초3 방과후 이용권·연말정산 절세·육아휴직 급여·시·도 지원금을 2026년 기준으로 한 번에 계산하세요.">
+<meta property="og:url" content="https://elisakim9777.github.io/childcare-benefit-hub/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://elisakim9777.github.io/childcare-benefit-hub/#website",
+      "url": "https://elisakim9777.github.io/childcare-benefit-hub/",
+      "name": "육아혜택 계산소",
+      "inLanguage": "ko-KR",
+      "description": "2026년 기준 육아·교육비 지원금과 연말정산 절세액을 계산하는 무료 도구 모음"
+    },
+    {
+      "@type": "WebApplication",
+      "name": "2026 육아·교육비 지원금 시뮬레이터",
+      "url": "https://elisakim9777.github.io/childcare-benefit-hub/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "웹 브라우저",
+      "inLanguage": "ko-KR",
+      "description": "자녀 나이, 거주 시·도, 맞벌이 여부, 소득 구간을 입력하면 2026년 아동수당·부모급여·방과후 이용권·자녀세액공제·교육비 공제·육아휴직 급여·지자체 지원금을 합산해 보여줍니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "계산 결과가 실제 지급액과 다른 이유는 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 계산기는 2026년 공개된 법령과 부처 안내를 바탕으로 한 추정치입니다. 실제 지급액은 가구원 수, 건강보험료, 재산, 지자체 조례, 신청 시점에 따라 달라지므로 복지로·정부24·고용24·홈택스의 최종 판정을 확인해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "육아휴직 급여 사후지급금은 없어졌나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2025년부터 육아휴직 급여는 복직 후 지급하던 사후지급금 제도가 폐지되어 휴직 기간 중 매월 전액 지급됩니다. 이 계산기도 사후지급금 없이 월별 급여를 합산합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "맞벌이 부부가 자녀 공제를 나눠 받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "자녀 기본공제, 자녀세액공제, 교육비 세액공제는 자녀별로 한 사람만 받을 수 있어 나눠 받을 수 없습니다. 반면 의료비 세액공제는 부부가 각자 받을 수 있고, 신용카드 소득공제는 각자 사용액으로 계산합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로 가기</a>
+
+<header class="site-nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">육</span>
+      육아혜택 계산소 <span class="brand-sub">2026</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="site-nav-links">☰</button>
+    <nav class="nav-links" id="site-nav-links" aria-label="주요 메뉴">
+      <a href="index.html" aria-current="page">지원금 계산기</a>
+      <a href="leave-calc.html">육아휴직</a>
+      <a href="tax-split.html">연말정산 몰아주기</a>
+      <a href="idolbom-calc.html">아이돌봄</a>
+      <a href="guides/index.html">가이드</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <div class="page-head">
+    <h1>2026 육아·교육비 지원금 계산기</h1>
+    <p class="lead">자녀 나이와 거주 지역만 넣으면 아동수당·부모급여·초3 방과후 이용권·연말정산 절세·육아휴직 급여·시·도 지원금까지 한 번에 합산해 보여 드립니다. 입력값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</p>
+    <div class="meta-row">
+      <span class="accent">2026년 법령·고시 기준</span>
+      <span>회원가입 없음</span>
+      <span>무료</span>
+      <span>최종 확인 2026-12-15</span>
+    </div>
+    <div class="presets" style="margin-top:14px;">
+      <button class="preset-btn" type="button" data-preset="seoulGrade3">서울 · 초3 외벌이</button>
+      <button class="preset-btn" type="button" data-preset="dualElem">맞벌이 · 초1 + 유아</button>
+      <button class="preset-btn" type="button" data-preset="newborn">신생아 맞벌이 (0세)</button>
+      <button class="preset-btn" type="button" data-preset="reset">처음부터 다시</button>
+    </div>
+  </div>
+
+  <div class="grid split">
+    <!-- 입력 -->
+    <div class="col sticky-col">
+      <div class="card hero">
+        <div class="hero-label">2026년 예상 연간 국가·세제 혜택</div>
+        <div class="hero-total" id="heroTotal">0원</div>
+        <div class="hero-monthly" id="heroMonthly">월 평균 약 0원 상당</div>
+        <div class="split-bar">
+          <div class="split-cash" id="barCash" style="width:50%"></div>
+          <div class="split-tax" id="barTax" style="width:50%"></div>
+        </div>
+        <div class="split-legend">
+          <span><i class="dot" style="background:#5eead4"></i>현금·이용권 <strong id="sumCash">0원</strong></span>
+          <span><i class="dot" style="background:#93c5fd"></i>연말정산 절세 <strong id="sumTax">0원</strong></span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>1. 자녀 정보</span>
+          <span class="tag" id="childCountTag">1명</span>
+        </div>
+        <div class="child-list" id="childList"></div>
+        <button class="add-child-btn" type="button" id="addChildBtn">+ 자녀 추가하기</button>
+        <p class="field-help">나이는 2026년 기준 만 나이입니다. 아동수당은 만 9세 미만, 자녀세액공제는 만 9세 이상부터 적용됩니다.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>2. 가구·지역 조건</span>
+          <span class="tag">2026 기준</span>
+        </div>
+
+        <div class="field">
+          <div class="field-label"><span>가구 근무 형태</span></div>
+          <div class="seg" id="dualSeg">
+            <button type="button" data-val="single">외벌이</button>
+            <button type="button" data-val="dual">맞벌이</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">
+            <span>부부 합산 월 세전 소득</span>
+            <span class="field-val" id="houseIncVal">600만 원</span>
+          </div>
+          <input type="range" id="houseIncRange" min="200" max="1800" step="50" value="600" aria-label="부부 합산 월 세전 소득">
+          <p class="field-help">아이돌봄서비스 판정과 자녀장려금 소득 요건에 사용됩니다.</p>
+        </div>
+
+        <div class="field">
+          <div class="field-label"><span>거주 시·도</span></div>
+          <select id="sidoSelect" aria-label="거주 시·도"></select>
+        </div>
+
+        <div class="field">
+          <div class="field-label"><span>아동수당 추가지급 지역</span></div>
+          <div class="seg" id="regionSeg" style="grid-template-columns:repeat(2,1fr);">
+            <button type="button" data-val="none">해당 없음</button>
+            <button type="button" data-val="noncapital">비수도권 +5천</button>
+            <button type="button" data-val="depop1">인구감소 우대 +1만</button>
+            <button type="button" data-val="depop2">인구감소 특별 +2만</button>
+          </div>
+          <p class="field-help">2026년부터 비수도권·인구감소지역 아동에게 월 5천~2만 원이 추가 지급됩니다. 시·도를 바꾸면 기본값이 자동 선택됩니다.</p>
+        </div>
+
+        <div class="field">
+          <div class="toggle-row" id="localPayToggle" role="button" tabindex="0" aria-pressed="false">
+            <div>
+              <div style="font-size:13px;font-weight:700;">지역사랑상품권으로 수령</div>
+              <div class="field-help" style="margin:0;">인구감소지역은 상품권 수령 시 월 1만 원 추가</div>
+            </div>
+            <div class="switch" id="localPaySwitch" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label"><span>주 공제자 총급여 구간</span></div>
+          <div class="seg" id="incomeSeg">
+            <button type="button" data-val="under70">7천만 원 이하</button>
+            <button type="button" data-val="over70">7천만 원 초과</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <div class="field-label">
+            <span>자녀 1인당 연간 교육비</span>
+            <span class="field-val" id="eduVal">240만 원</span>
+          </div>
+          <input type="range" id="eduRange" min="0" max="500" step="20" value="240" aria-label="자녀 1인당 연간 교육비">
+          <p class="field-help">방과후·급식·교복·현장체험학습비. 취학 전과 초1~2는 예체능 학원비(태권도·피아노 등)도 포함됩니다.</p>
+        </div>
+
+        <div class="field">
+          <div class="toggle-row" id="leaveToggle" role="button" tabindex="0" aria-pressed="false">
+            <div>
+              <div style="font-size:13px;font-weight:700;">육아휴직 급여 함께 계산</div>
+              <div class="field-help" style="margin:0;">만 9세 이하 또는 영유아 자녀가 있을 때</div>
+            </div>
+            <div class="switch" id="leaveSwitch" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div id="leaveInputs" class="hidden" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border);">
+          <div class="field">
+            <div class="field-label">
+              <span>본인 월 통상임금 (세전)</span>
+              <span class="field-val" id="wage1Val">350만 원</span>
+            </div>
+            <input type="range" id="wage1" min="150" max="600" step="10" value="350" aria-label="본인 월 통상임금">
+          </div>
+          <div class="field">
+            <div class="field-label">
+              <span>본인 휴직 개월 수</span>
+              <span class="field-val" id="months1Val">6개월</span>
+            </div>
+            <input type="range" id="months1" min="1" max="12" step="1" value="6" aria-label="본인 휴직 개월 수">
+          </div>
+          <div class="field">
+            <div class="toggle-row" id="sixToggle" role="button" tabindex="0" aria-pressed="false">
+              <div>
+                <div style="font-size:13px;font-weight:700;">6+6 부모함께육아휴직제</div>
+                <div class="field-help" style="margin:0;">생후 18개월 이내 자녀 · 부모 모두 휴직</div>
+              </div>
+              <div class="switch" id="sixSwitch" aria-hidden="true"></div>
+            </div>
+          </div>
+          <div id="spouseInputs" class="hidden" style="margin-top:10px;">
+            <div class="field">
+              <div class="field-label">
+                <span>배우자 월 통상임금</span>
+                <span class="field-val" id="wage2Val">320만 원</span>
+              </div>
+              <input type="range" id="wage2" min="150" max="600" step="10" value="320" aria-label="배우자 월 통상임금">
+            </div>
+            <div class="field">
+              <div class="field-label">
+                <span>배우자 휴직 개월 수</span>
+                <span class="field-val" id="months2Val">6개월</span>
+              </div>
+              <input type="range" id="months2" min="1" max="12" step="1" value="6" aria-label="배우자 휴직 개월 수">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 결과 -->
+    <div class="col">
+      <div class="card">
+        <div class="card-title">
+          <span>국가 지원 · 세금 혜택 계산</span>
+          <span class="tag">자동 반영</span>
+        </div>
+        <div class="benefit-list" id="benefitList"></div>
+      </div>
+
+      <div class="card" id="dualCard">
+        <div class="card-title">
+          <span id="dualCardTitle">맞벌이 핵심 체크 &amp; 절세 팁</span>
+          <span class="tag" id="dualTag">맞벌이 기준</span>
+        </div>
+        <div id="dualDetails"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span id="localCardTitle">시·도별 출산·양육 지원금</span>
+          <span class="tag">2026.10~12 기준</span>
+        </div>
+        <div id="localDetailBox"></div>
+        <p class="footnote">※ 광역(시·도) 단위 대표 지원금입니다. 시·군·구 자체 출산축하금·입학준비금은 별도로 중복 수령되는 곳이 많으니 거주지 구청·복지로에서 함께 확인하세요.</p>
+      </div>
+
+      <div class="card hidden" id="leaveResultCard">
+        <div class="card-title">
+          <span>육아휴직 월별 실수령액</span>
+          <span class="tag">사후지급금 폐지</span>
+        </div>
+        <div style="font-size:13px;color:var(--text-sub);" id="leaveSummaryText"></div>
+        <div class="leave-grid" id="leaveMonthGrid"></div>
+        <p class="footnote">※ 고용보험 가입 근로자 기준이며, 통상임금 100%·상한액 적용 후 금액입니다. 육아휴직 급여는 소득세가 과세되지 않지만 건강보험료는 부과될 수 있습니다.</p>
+      </div>
+
+      <div class="card">
+        <div class="actions">
+          <button class="btn-primary" type="button" id="copySummaryBtn">계산 결과 요약 복사</button>
+          <a class="btn-ghost" href="tax-split.html">연말정산 몰아주기 계산</a>
+        </div>
+        <pre id="summaryBox" class="summary-pre hidden" aria-live="polite"></pre>
+        <p class="footnote">※ 2026년 시행 소득세법·아동수당법·고용보험법·성평등가족부 아이돌봄 지원사업·복지로 시·도 공식 안내를 참고한 추정치입니다. 실제 지급·공제액은 복지로·정부24·고용24·홈택스 기준을 따릅니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 콘텐츠 ================= -->
+  <section class="block" id="whats-new">
+    <h2><span class="num">01</span>2026년에 달라진 육아 지원, 숫자로 정리</h2>
+    <p style="color:var(--text-sub);font-size:14px;margin:0 0 12px;">2026년 1월 1일 이후 지출·출생·지급분부터 적용되는 변화만 모았습니다. 아래 표의 금액이 이 계산기에 그대로 반영됩니다.</p>
+    <div class="table-wrap">
+      <table>
+        <caption>2026년 육아·교육 지원 제도 주요 변경</caption>
+        <thead>
+          <tr><th>제도</th><th>2025년까지</th><th>2026년</th><th>적용 시점</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>아동수당</td><td>만 8세 미만 월 10만 원</td><td>만 9세 미만 월 10만 원 + 비수도권 5천 원·인구감소지역 최대 2만 원(+상품권 1만 원)</td><td>2026년 1월분 소급, 4월 지급</td></tr>
+          <tr><td>자녀세액공제</td><td>만 8세 이상</td><td>만 9세 이상(아동수당과 중복 방지)</td><td>2026년 귀속 연말정산</td></tr>
+          <tr><td>예체능 학원비 공제</td><td>취학 전 아동만</td><td>만 9세 미만 또는 초2 이하까지 확대(15%, 연 300만 원 한도)</td><td>2026년 1월 1일 이후 지출분</td></tr>
+          <tr><td>보육수당 비과세</td><td>자녀 수와 무관 월 20만 원</td><td>자녀 1인당 월 20만 원(맞벌이는 부부 각각)</td><td>2026년 지급분</td></tr>
+          <tr><td>초3 방과후 이용권</td><td>없음</td><td>초등 3학년 희망 학생 연 50만 원(학기당 25만 원)</td><td>2026년 3월</td></tr>
+          <tr><td>신용카드 소득공제 한도</td><td>자녀 수와 무관 300만 원</td><td>총급여 7천만 원 이하 기준 자녀 1명 350만 원·2명 이상 400만 원</td><td>2026년 사용분</td></tr>
+          <tr><td>육아휴직 급여</td><td>사후지급금 25% 적립</td><td>사후지급금 폐지, 월 상한 250만 원(6+6은 최대 450만 원)</td><td>2025년 이후 휴직분</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px;color:var(--text-sub);">아동수당은 2027년 만 10세 미만, 2028년 만 11세 미만으로 매년 한 살씩 확대되어 2030년 만 13세 미만까지 이어집니다. 자녀세액공제 연령도 같은 속도로 함께 올라가므로, 두 제도는 겹치지 않고 한쪽만 적용됩니다.</p>
+  </section>
+
+  <section class="block">
+    <h2><span class="num">02</span>계산기에 반영된 공식</h2>
+    <div class="grid-2">
+      <div class="card flat">
+        <div class="card-title"><span>현금·이용권</span><span class="tag">합산</span></div>
+        <ul style="margin:0;padding-left:18px;font-size:13.5px;color:var(--text-sub);line-height:1.75;">
+          <li>아동수당 = 대상 아동 수 × (10만 원 + 지역 추가분 + 상품권 추가분) × 12개월</li>
+          <li>부모급여 = 0세 100만 원·1세 50만 원 × 12개월</li>
+          <li>초3 방과후 이용권 = 초3 자녀 수 × 50만 원</li>
+          <li>육아휴직 급여 = 월별 상한(250·300·350·400·450만 원) 적용 후 합산</li>
+        </ul>
+      </div>
+      <div class="card flat">
+        <div class="card-title"><span>연말정산 절세</span><span class="tag">추정</span></div>
+        <ul style="margin:0;padding-left:18px;font-size:13.5px;color:var(--text-sub);line-height:1.75;">
+          <li>자녀세액공제 = 1명 25만 원·2명 55만 원·3명 이상 55만 원 + 1명당 40만 원 (지방소득세 포함 시 27만 5천·60만 5천 원)</li>
+          <li>교육비 = min(지출액, 300만 원) × 15% × 대상 자녀 수 (지방소득세 포함 16.5%)</li>
+          <li>신용카드 = 늘어난 한도 × 16.5%(소득세 15% + 지방소득세 1.5%), 카드 사용액이 한도에 닿을 때의 최대치</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout info">
+      <strong>세액공제와 소득공제는 다릅니다.</strong> 자녀세액공제·교육비 공제는 계산된 세금에서 직접 빼는 <strong>세액공제</strong>라 소득 구간과 무관하게 금액이 같습니다. 반면 자녀 기본공제와 신용카드 공제는 과세표준을 줄이는 <strong>소득공제</strong>여서 소득이 높을수록 환급 효과가 커집니다. 그래서 맞벌이 가구는 공제 항목을 어느 배우자에게 몰아줄지에 따라 1년에 수십만 원 차이가 납니다.
+    </div>
+  </section>
+
+  <section class="block">
+    <h2><span class="num">03</span>상황별로 더 정확하게 계산하기</h2>
+    <div class="link-cards cols-3">
+      <a class="link-card" href="leave-calc.html">
+        <div class="lc-kicker">계산기</div>
+        <div class="lc-title">2026 육아휴직 급여 계산기</div>
+        <p class="lc-desc">6+6 부모함께육아휴직제, 월별 상한, 사후지급금 폐지를 반영해 부부 합산 급여를 계산합니다.</p>
+      </a>
+      <a class="link-card" href="tax-split.html">
+        <div class="lc-kicker">계산기</div>
+        <div class="lc-title">맞벌이 연말정산 몰아주기</div>
+        <p class="lc-desc">자녀 기본공제·세액공제·교육비는 고소득자에게, 의료비는 저소득자에게. 배분별 절세액을 비교합니다.</p>
+      </a>
+      <a class="link-card" href="idolbom-calc.html">
+        <div class="lc-kicker">계산기</div>
+        <div class="lc-title">아이돌봄서비스 지원 판정기</div>
+        <p class="lc-desc">맞벌이 25% 소득 경감과 중위소득 250% 기준으로 가~마형 판정과 월 본인부담금을 계산합니다.</p>
+      </a>
+      <a class="link-card" href="guides/child-allowance-2026.html">
+        <div class="lc-kicker">가이드</div>
+        <div class="lc-title">아동수당 만 9세 확대 총정리</div>
+        <p class="lc-desc">지역별 가산 5천~2만 원, 상품권 추가 1만 원, 2017년생 특례와 신청 방법까지.</p>
+      </a>
+      <a class="link-card" href="guides/arts-tax-credit-2026.html">
+        <div class="lc-kicker">가이드</div>
+        <div class="lc-title">초1~2 예체능 학원비 15% 공제</div>
+        <p class="lc-desc">태권도·피아노·미술학원비를 돌려받는 조건과 납입증명서 준비 요령.</p>
+      </a>
+      <a class="link-card" href="guides/sido-birth-support-2026.html">
+        <div class="lc-kicker">가이드</div>
+        <div class="lc-title">17개 시·도 출산지원금 비교</div>
+        <p class="lc-desc">서울·인천·전남·강원 등 광역 지원금을 한 표로 비교하고 중복 수령 포인트를 정리했습니다.</p>
+      </a>
+      <a class="link-card" href="guides/grade3-voucher-2026.html">
+        <div class="lc-kicker">가이드</div>
+        <div class="lc-title">초3 방과후 이용권 50만 원</div>
+        <p class="lc-desc">2026년 3월 신설. 신청 대상, 사용 범위, 제로페이 시범 교육청까지.</p>
+      </a>
+      <a class="link-card" href="about.html">
+        <div class="lc-kicker">안내</div>
+        <div class="lc-title">계산 기준과 출처</div>
+        <p class="lc-desc">이 사이트가 어떤 법령과 고시를 근거로 숫자를 만들었는지 투명하게 공개합니다.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2><span class="num">04</span>자주 묻는 질문</h2>
+    <div class="faq-list">
+      <details class="faq">
+        <summary>계산 결과가 실제 지급액과 다른 이유는 무엇인가요?</summary>
+        <div class="faq-body">
+          <p>이 사이트는 2026년 공개된 법령과 부처 안내를 바탕으로 한 <strong>추정치</strong>를 보여 줍니다. 실제 금액은 가구원 수, 건강보험료 본인부담금, 재산, 지자체 조례, 신청 시점에 따라 달라집니다. 특히 아이돌봄서비스는 건강보험료로 소득을 판정하고, 지자체 출산지원금은 시·군·구 조례마다 조건이 다릅니다.</p>
+          <p>최종 확인은 복지로(아동수당·부모급여), 정부24(지자체 지원), 고용24(육아휴직 급여), 홈택스(연말정산)에서 하시는 것이 정확합니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>아동수당과 자녀세액공제를 동시에 받을 수 있나요?</summary>
+        <div class="faq-body">
+          <p>같은 자녀로 두 제도를 겹쳐 받을 수 없습니다. 2026년에는 아동수당이 만 9세 미만까지 지급되고, 자녀세액공제는 만 9세 이상 자녀부터 적용됩니다. 자녀가 9세가 되는 해부터 아동수당 대신 연말정산 공제로 넘어가는 구조입니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>육아휴직 급여 사후지급금은 없어졌나요?</summary>
+        <div class="faq-body">
+          <p>2025년부터 육아휴직 급여의 사후지급금 제도가 폐지되어, 복직 후에 몰아 받던 25%를 떼지 않고 휴직 기간 중 매월 전액 지급합니다. 이 계산기의 월별 표도 사후지급금 없이 산정한 금액입니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>초등 3학년 방과후 이용권은 어디에 쓸 수 있나요?</summary>
+        <div class="faq-body">
+          <p>2026년 3월부터 초등 3학년 희망 학생에게 연 50만 원(학기당 25만 원)이 바우처로 지급됩니다. 2026년에는 <strong>학교 안에서 운영하는 방과후 프로그램</strong>에 우선 사용할 수 있고, 부산·인천·세종·충북·전북·전남 6개 시도교육청은 제로페이 연계로 시범 운영합니다. 사용 범위는 이후 단계적으로 넓어질 예정입니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>맞벌이인데 자녀 공제를 부부가 나눠 받을 수 있나요?</summary>
+        <div class="faq-body">
+          <p>자녀 기본공제, 자녀세액공제, 교육비 세액공제는 자녀별로 한 사람만 받을 수 있어 나눌 수 없습니다. 반면 의료비 세액공제는 부부가 각자 지출한 금액으로 받을 수 있고, 신용카드 소득공제도 각자 사용액으로 계산합니다. 어느 쪽에 몰아줄지에 따라 총 절세액이 달라지므로 <a href="tax-split.html">몰아주기 계산기</a>로 미리 비교해 보세요.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2><span class="num">05</span>참고한 자료</h2>
+    <div class="card flat sources">
+      <p style="margin-top:0;">계산 기준일 2026년 12월 15일. 아래 자료의 2026년 시행분을 반영했습니다.</p>
+      <ol>
+        <li>아동수당법(법률 제21489호) 및 같은 법 부칙 — 지급 연령 단계적 확대, 지역 추가지급</li>
+        <li>소득세법 제59조의2(자녀세액공제)·제59조의4(교육비·의료비 세액공제) 및 2026년 개정 부칙</li>
+        <li>조세특례제한법 제126조의2 — 자녀 수별 신용카드 소득공제 한도</li>
+        <li>보건복지부 「아동수당 확대」 보도자료(2026.4.24), 복지로 서비스 안내</li>
+        <li>교육부 「2026년 온동네 초등돌봄·교육 추진 방안」(2026.2.3) — 초3 방과후 이용권</li>
+        <li>성평등가족부 「2026년도 아이돌봄서비스 비용 및 지원가구 소득기준」(고시 제2025-12호)</li>
+        <li>고용노동부 고용24·1350 상담 — 육아휴직 급여 상한 및 6+6 부모함께육아휴직제</li>
+        <li>국세청 연말정산 종합 안내 — 교육비·보육수당 비과세</li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="mark" aria-hidden="true">육</span>육아혜택 계산소</a>
+        <p>2026년 기준 육아·교육비 지원금을 누구나 무료로 계산해 보는 도구 모음입니다. 회원가입도, 입력값 저장도 없습니다. 모든 계산은 사용자의 브라우저 안에서만 이루어집니다.</p>
+      </div>
+      <nav class="footer-nav" aria-label="바닥글 메뉴">
+        <div class="footer-col">
+          <h4>계산기</h4>
+          <ul>
+            <li><a href="index.html">지원금 종합 계산</a></li>
+            <li><a href="leave-calc.html">육아휴직 급여</a></li>
+            <li><a href="tax-split.html">연말정산 몰아주기</a></li>
+            <li><a href="idolbom-calc.html">아이돌봄 판정</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>가이드</h4>
+          <ul>
+            <li><a href="guides/child-allowance-2026.html">아동수당 2026</a></li>
+            <li><a href="guides/arts-tax-credit-2026.html">예체능 학원비 공제</a></li>
+            <li><a href="guides/sido-birth-support-2026.html">시·도 출산지원금</a></li>
+            <li><a href="guides/grade3-voucher-2026.html">초3 방과후 이용권</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>사이트</h4>
+          <ul>
+            <li><a href="about.html">소개·계산 기준</a></li>
+            <li><a href="privacy.html">개인정보처리방침</a></li>
+            <li><a href="contact.html">문의하기</a></li>
+            <li><a href="guides/index.html">가이드 전체</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-current-year>2026</span> 육아혜택 계산소. 본 사이트의 계산 결과는 참고용 추정치이며, 법적·재무적 판단의 근거가 될 수 없습니다. 실제 지급·공제 여부는 관계 기관의 결정을 따릅니다.</p>
+      <p>이 사이트는 Google AdSense 등 제3자 광고를 게재할 수 있으며, 광고 수익은 사이트 운영에 사용됩니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 확인해 주세요.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">복사했어요.</div>
+<script src="assets/common.js"></script>
+<script src="assets/simulator.js"></script>
+</body>
+</html>
